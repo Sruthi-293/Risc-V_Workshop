@@ -6,8 +6,8 @@ In this project, a C program hands two values to a hand-written RISC-V assembly 
 
 ## Contents
 - [Project Goals](#project-goals)
-- [Getting Started](#getting-started)
-- [Background Concepts](#background-concepts)
+- [Tools_Required](#tools_required)
+- [Concepts](concepts)
 - [The Program](#the-program)
 - [Running on Spike](#running-on-spike)
 - [Looking at the Machine Code](#looking-at-the-machine-code)
