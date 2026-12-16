@@ -1,1 +1,1 @@
-# Risc-V_Workshop
+# RISC-V_Workshop
